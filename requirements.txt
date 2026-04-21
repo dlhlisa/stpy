@@ -117,7 +117,7 @@ PySocks==1.7.1
 pytest==8.4.2
 pytest-cov==7.0.0
 python-dateutil==2.9.0.post0
-python-dotenv==1.1.0
+python-dotenv==1.2.2
 python-json-logger==3.3.0
 pytokens==0.4.0
 pytz==2025.2
